@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350714076831",
+    "project_id": "mobicloud-app",
+    "storage_bucket": "mobicloud-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350714076831:android:41deecbf43568edad44caa",
+        "android_client_info": {
+          "package_name": "com.example.mobi_cloud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7e9VKncncHekLm27_u_McI_Koy0mRDNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
